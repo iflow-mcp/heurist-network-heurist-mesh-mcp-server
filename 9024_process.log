@@ -1,0 +1,4 @@
+2026-02-12 23:58:35 [INFO] 开始阅读代码分析项目
+2026-02-12 23:58:40 [INFO] 项目分析完成：Python MCP服务端，支持stdio和SSE协议
+2026-02-12 23:58:57 [INFO] 配置文件修改完成，包名: iflow-mcp_heurist-network-mesh-mcp-server
+2026-02-13 00:00:34 [INFO] 本地测试成功，17个工具正常

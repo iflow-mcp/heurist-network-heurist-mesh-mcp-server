@@ -1,5 +1,5 @@
 [project]
-name = "mesh-mcp-server"
+name = "iflow-mcp_heurist-network-mesh-mcp-server"
 version = "0.1.0"
 description = "MCP server for accessing mesh agents through Claude"
 readme = "README.md"
@@ -32,8 +32,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mesh-tool-server = "mesh_mcp_server.server:main"
-mcp-agents-server = "mesh_mcp_server.agents_server:app"
+mesh-tool-server = "mesh_mcp_server.tool_server:main"
 
 [build-system]
 requires = ["hatchling"]
